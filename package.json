@@ -1,6 +1,6 @@
 {
   "name": "mock-oidc-provider",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Mock OIDC-compatible IdP based on config file",
   "main": "dist/server.js",
   "scripts": {

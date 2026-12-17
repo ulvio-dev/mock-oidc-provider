@@ -406,3 +406,21 @@ npm run build:client
 # Development mode (build and run)
 npm run dev
 ```
+
+## Releasing
+
+Images are published to `ghcr.io/ulvio-dev/mock-oidc-provider` by the `publish.yml` workflow:
+
+| Trigger              | Image tags               |
+| -------------------- | ------------------------ |
+| Push to `main`       | `main`                   |
+| Push a `vX.Y.Z` tag  | `X.Y.Z`, `X.Y`, `latest` |
+
+To release a version, bump it in a pull request with `npm version <X.Y.Z> --no-git-tag-version`. Once that is
+merged, tag the merge commit:
+
+```bash
+git checkout main && git pull
+git tag vX.Y.Z
+git push origin vX.Y.Z
+```
